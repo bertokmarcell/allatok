@@ -1,0 +1,58 @@
+body{
+    margin: auto;
+    
+}
+
+main{
+    box-sizing: border-box;
+    max-width: 900px;
+}
+
+.cardholder{
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.kep{
+    box-sizing: border-box;
+    max-width: 200px;
+}
+/*
+<article>
+            <div class="cardholder">
+            <div class="card">
+                <div class="card-body">
+                    <img src="letöltés (1).jpg" alt="place" class="kep">
+                    <h4 class="card-title">nev</h4>
+                    <p>faj</p>
+                    <p>eletkor</p>
+                    <p>erdekesseg</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    <img src="letöltés (2).jpg" alt="place" class="kep">
+                    <h4>nev</h4>
+                    <p>faj</p>
+                    <p>eletkor</p>
+                    <p>erdekesseg</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    <img src="letöltés (3).jpg" alt="place" class="kep">
+                    <h4>nev</h4>
+                    <p>faj</p>
+                    <p>eletkor</p>
+                    <p>erdekesseg</p>
+                </div>
+            </div>
+            </div>
+            <section class="text-center">
+                <button class="btn btn-succes nev_no mt-2">rendezes fejnev szerint</button>
+                <button class="btn btn-succes nev_csokk mt-2">rendezes fejnev szerint</button>
+                <button class="btn btn-succes nev_no mt-2">rendezes eletkor szerint</button>
+                <button class="btn btn-succes nev_csokk mt-2">rendezes eletkor szerint</button> 
+            </section>
+        </article>
+*/
